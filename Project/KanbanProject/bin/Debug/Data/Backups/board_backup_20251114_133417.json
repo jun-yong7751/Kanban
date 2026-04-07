@@ -1,0 +1,458 @@
+[
+  {
+    "id": 1,
+    "title": "BoardCard \uD074\uB798\uC2A4 \uC815\uC758",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Core"
+    ],
+    "status": "Done",
+    "deadline": "2025-1-07T00:00:00",
+    "completedDate": "2025-11-13T17:49:51.671035+09:00",
+    "content": "BoardCard \uD074\uB798\uC2A4 \uC815\uC758\r\n- \uC0AC\uC6A9\uC790 \uC815\uC758 \uC815\uB82C(\uB4DC\uB798\uADF8) \uC704\uD55C order \uBCC0\uC218 \uCD94\uAC00\r\n- \uBCF4\uAD00\uD568 \uAE30\uB2A5\uC744 \uC704\uD574 isArchived \uBCC0\uC218 \uCD94\uAC00",
+    "order": 2,
+    "isArchived": true
+  },
+  {
+    "id": 2,
+    "title": "MainViewModel \uC0DD\uC131 \uBC0F ObservableCollection \uC5F0\uACB0",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-07T00:00:00",
+    "completedDate": "2025-11-13T17:03:38.5985631+09:00",
+    "content": "MainViewModel \uC0DD\uC131 \uBC0F ObservableCollection \uC5F0\uACB0",
+    "order": 0,
+    "isArchived": true
+  },
+  {
+    "id": 3,
+    "title": "MainWindow \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131 (\uC804\uCCB4 \uD504\uB808\uC784, \uD544\uD130/\uBCF4\uB4DC \uC601\uC5ED \uBC30\uCE58)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-07T00:00:00",
+    "completedDate": "2025-11-13T13:21:29.5587876+09:00",
+    "content": "MainWindow \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "order": 1,
+    "isArchived": true
+  },
+  {
+    "id": 4,
+    "title": "\uC571 \uC2DC\uC791 \uC2DC \uB370\uC774\uD130 \uB85C\uB4DC \uBC0F UI \uBC18\uC601",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend",
+      "Data"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-07T00:00:00",
+    "completedDate": "2025-11-13T13:21:39.1296603+09:00",
+    "content": "\uC571 \uC2DC\uC791 \uC2DC \uB370\uC774\uD130 \uB85C\uB4DC \uBC0F UI \uBC18\uC601",
+    "order": 3,
+    "isArchived": true
+  },
+  {
+    "id": 5,
+    "title": "WPF \uD504\uB85C\uC81D\uD2B8 \uC0DD\uC131 \uBC0F \uAD6C\uC870 \uC138\uD305 (MVVM \uAE30\uBC18 \uD3F4\uB354 \uAD6C\uC870)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "System"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-08T00:00:00",
+    "completedDate": "2025-11-13T13:22:04.9344736+09:00",
+    "content": "WPF \uD504\uB85C\uC81D\uD2B8 \uC0DD\uC131 \uBC0F \uAD6C\uC870 \uC138\uD305",
+    "order": 10,
+    "isArchived": true
+  },
+  {
+    "id": 6,
+    "title": "\uB370\uC774\uD130 \uBCC0\uACBD \uAC10\uC9C0 \uBC0F \uC790\uB3D9 \uC800\uC7A5",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-08T00:00:00",
+    "completedDate": "2025-11-13T13:22:28.4742029+09:00",
+    "content": "\uB370\uC774\uD130 \uBCC0\uACBD \uAC10\uC9C0 \uBC0F \uC790\uB3D9 \uC800\uC7A5",
+    "order": 11,
+    "isArchived": true
+  },
+  {
+    "id": 7,
+    "title": "FileRepository \uAD6C\uD604 (JSON \uAE30\uBC18, \uD30C\uC77C \uC785\uCD9C\uB825 \uC804\uB2F4)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Data"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-08T00:00:00",
+    "completedDate": "2025-11-13T13:22:39.8714927+09:00",
+    "content": "FileRepository \uAD6C\uD604",
+    "order": 13,
+    "isArchived": true
+  },
+  {
+    "id": 8,
+    "title": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uCD94\uAC00/\uC0AD\uC81C \uAE30\uB2A5",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-08T00:00:00",
+    "completedDate": "2025-11-13T13:22:50.9938812+09:00",
+    "content": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uCD94\uAC00/\uC0AD\uC81C \uAE30\uB2A5",
+    "order": 15,
+    "isArchived": true
+  },
+  {
+    "id": 9,
+    "title": "\uCE74\uB4DC \uB4DC\uB798\uADF8 \uC774\uBCA4\uD2B8 \uBC14\uC778\uB529",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-09T00:00:00",
+    "completedDate": "2025-11-13T17:04:24.3026876+09:00",
+    "content": "\uCE74\uB4DC \uB4DC\uB798\uADF8 \uC774\uBCA4\uD2B8 \uBC14\uC778\uB529",
+    "order": 20,
+    "isArchived": true
+  },
+  {
+    "id": 10,
+    "title": "\uB4DC\uB86D \uC2DC Status \uBCC0\uACBD \uBC0F \uC800\uC7A5 \uCC98\uB9AC",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-09T00:00:00",
+    "completedDate": "2025-11-13T13:24:16.0102703+09:00",
+    "content": "\uB4DC\uB86D \uC2DC Status \uBCC0\uACBD \uBC0F \uC800\uC7A5 \uCC98\uB9AC",
+    "order": 22,
+    "isArchived": true
+  },
+  {
+    "id": 11,
+    "title": "\uD544\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC\uC73C\uB85C \uC804\uCCB4 \uCE74\uB4DC \uD45C\uC2DC",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-09T00:00:00",
+    "completedDate": "2025-11-13T13:24:24.1645695+09:00",
+    "content": "\uD544\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC\uC73C\uB85C \uC804\uCCB4 \uCE74\uB4DC \uD45C\uC2DC",
+    "order": 24,
+    "isArchived": true
+  },
+  {
+    "id": 12,
+    "title": "To-Do / In-Progress / Done 3\uCEEC\uB7FC \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-09T00:00:00",
+    "completedDate": "2025-11-13T13:24:36.6036603+09:00",
+    "content": "To-Do / In-Progress / Done 3\uCEEC\uB7FC \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "order": 26,
+    "isArchived": true
+  },
+  {
+    "id": 13,
+    "title": "\uD31D\uC5C5\uC5D0\uC11C \uCE74\uB4DC \uC800\uC7A5/\uB2EB\uAE30 \uB85C\uC9C1 \uAD6C\uD604",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-10T00:00:00",
+    "completedDate": "2025-11-13T13:49:07.4938644+09:00",
+    "content": "\uD31D\uC5C5\uC5D0\uC11C \uCE74\uB4DC \uC800\uC7A5/\uB2EB\uAE30 \uB85C\uC9C1 \uAD6C\uD604\r\n- \uC81C\uBAA9 \uB204\uB77D \uC2DC \uC800\uC7A5 \uC548\uB428 \uACBD\uACE0",
+    "order": 14,
+    "isArchived": true
+  },
+  {
+    "id": 14,
+    "title": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uC678 \uD544\uB4DC \uAD6C\uC131 (\uB2F4\uB2F9\uC790, \uB9C8\uAC10\uC77C \uB4F1)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-10T00:00:00",
+    "completedDate": "2025-11-13T13:25:14.1414035+09:00",
+    "content": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uC678 \uD544\uB4DC \uAD6C\uC131",
+    "order": 17,
+    "isArchived": true
+  },
+  {
+    "id": 15,
+    "title": "\uB9C8\uAC10\uC77C \uD544\uD130 \uAE30\uB2A5(\uAE30\uAC04 \uC870\uAC74)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-10T00:00:00",
+    "completedDate": "2025-11-13T13:25:24.0193247+09:00",
+    "content": "\uB9C8\uAC10\uC77C \uD544\uD130 \uAE30\uB2A5",
+    "order": 18,
+    "isArchived": true
+  },
+  {
+    "id": 16,
+    "title": "\uC608\uC678 \uCC98\uB9AC (\uD30C\uC77C \uC5C6\uC74C/\uC190\uC0C1 \uC2DC \uAE30\uBCF8 \uB370\uC774\uD130 \uC0DD\uC131)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Data"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-10T00:00:00",
+    "completedDate": "2025-11-13T13:31:47.0731265+09:00",
+    "content": "\uC608\uC678 \uCC98\uB9AC \uAD00\uB828 \uC791\uC5C5",
+    "order": 19,
+    "isArchived": true
+  },
+  {
+    "id": 17,
+    "title": "\uB2F4\uB2F9\uC790 \uD544\uD130 \uAE30\uB2A5(\uB2E8\uC21C \uBB38\uC790\uC5F4 \uBE44\uAD50)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-11T00:00:00",
+    "completedDate": "2025-11-13T13:25:53.1302462+09:00",
+    "content": "\uB2F4\uB2F9\uC790 \uD544\uD130 \uAE30\uB2A5",
+    "order": 21,
+    "isArchived": true
+  },
+  {
+    "id": 18,
+    "title": "\uCE74\uB4DC \uB354\uBE14\uD074\uB9AD \u2192 \uC218\uC815 \uD31D\uC5C5 \uC5F4\uAE30 \uBC0F \uC800\uC7A5 \uBC18\uC601",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-11T00:00:00",
+    "completedDate": "2025-11-13T13:25:56.3987745+09:00",
+    "content": "\uCE74\uB4DC \uB354\uBE14\uD074\uB9AD \u2192 \uC218\uC815 \uD31D\uC5C5 \uC5F4\uAE30 \uBC0F \uC800\uC7A5 \uBC18\uC601",
+    "order": 23,
+    "isArchived": true
+  },
+  {
+    "id": 19,
+    "title": "\uD0DC\uADF8 \uD544\uD130 \uAE30\uB2A5",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-11T00:00:00",
+    "completedDate": "2025-11-13T14:45:45.0985145+09:00",
+    "content": "\uD0DC\uADF8 \uD544\uD130 \uAE30\uB2A5",
+    "order": 12,
+    "isArchived": true
+  },
+  {
+    "id": 20,
+    "title": "\u002B \uBC84\uD2BC \uD074\uB9AD \uC2DC \uD31D\uC5C5 \uD45C\uC2DC \uBC0F \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-11T00:00:00",
+    "completedDate": "2025-11-13T16:30:29.362016+09:00",
+    "content": "\uBC84\uD2BC \uD074\uB9AD \uC2DC \uD31D\uC5C5 \uD45C\uC2DC \uBC0F \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "order": 25,
+    "isArchived": true
+  },
+  {
+    "id": 21,
+    "title": "\uBCF5\uD569 \uD544\uD130 \uC870\uD569 (\uD0DC\uADF8\u002B\uB2F4\uB2F9\uC790\u002B\uB9C8\uAC10\uC77C)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-12T00:00:00",
+    "completedDate": "2025-11-14T09:14:29.6157893+09:00",
+    "content": "\uBCF5\uD569 \uD544\uD130 \uC870\uD569",
+    "order": 7,
+    "isArchived": true
+  },
+  {
+    "id": 22,
+    "title": "\uCE74\uB4DC \uC0AD\uC81C \uBC84\uD2BC \u2192 \uC0AD\uC81C \uD655\uC778 \uB2E4\uC774\uC5BC\uB85C\uADF8 \uBC0F \uC0AD\uC81C \uCC98\uB9AC",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-12T00:00:00",
+    "completedDate": "2025-11-13T13:26:22.2461931+09:00",
+    "content": "\uCE74\uB4DC \uC0AD\uC81C \uBC84\uD2BC \u2192 \uC0AD\uC81C \uD655\uC778 \uB2E4\uC774\uC5BC\uB85C\uADF8 \uBC0F \uC0AD\uC81C \uCC98\uB9AC",
+    "order": 27,
+    "isArchived": true
+  },
+  {
+    "id": 23,
+    "title": "\uCE74\uB4DC \uD15C\uD50C\uB9BF \uB514\uC790\uC778",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-12T00:00:00",
+    "completedDate": "2025-11-13T13:26:27.5683463+09:00",
+    "content": "\uCE74\uB4DC \uD15C\uD50C\uB9BF \uB514\uC790\uC778",
+    "order": 28,
+    "isArchived": true
+  },
+  {
+    "id": 25,
+    "title": "\uB4DC\uB798\uADF8 \uC911 \uC2DC\uAC01 \uD6A8\uACFC(\uD22C\uBA85\uB3C4/\uBBF8\uB9AC\uBCF4\uAE30)",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-13T00:00:00",
+    "completedDate": "2025-11-13T15:49:22.2629871+09:00",
+    "content": "\uB4DC\uB798\uADF8 \uC911 \uC2DC\uAC01 \uD6A8\uACFC\r\n- Adorner\uB85C \uC120 \uADF8\uC5B4\uC11C \uB4DC\uB798\uADF8 \uC774\uB3D9\uB420 \uC704\uCE58 \uD45C\uC2DC",
+    "order": 9,
+    "isArchived": true
+  },
+  {
+    "id": 26,
+    "title": "\uBC1C\uD45C \uC900\uBE44",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Docs"
+    ],
+    "status": "ToDo",
+    "deadline": "2025-11-21T00:00:00",
+    "completedDate": null,
+    "content": "\uC2DC\uC5F0 \uC21C\uC11C \uAD6C\uC131, \uCEA1\uCC98, \uBC1C\uD45C \uC790\uB8CC \uC81C\uC791",
+    "order": 0,
+    "isArchived": false
+  },
+  {
+    "id": 28,
+    "title": "\uD1B5\uD569 \uD14C\uC2A4\uD2B8",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Test"
+    ],
+    "status": "ToDo",
+    "deadline": "2025-11-18T00:00:00",
+    "completedDate": null,
+    "content": "\uD1B5\uD569 \uD14C\uC2A4\uD2B8 \uAD00\uB828 \uC791\uC5C5\r\n- \uBD88\uB7EC\uC62C \uB370\uC774\uD130 \uC0DD\uC131\r\n- \uAD6C\uD604\uD55C \uBAA8\uB4E0 \uAE30\uB2A5 \uC810\uAC80\r\n- \uC624\uB958 \uAC00\uB2A5\uD55C \uC0C1\uD669 \uC218\uC9D1 \uD6C4 \uAC80\uD1A0",
+    "order": 1,
+    "isArchived": false
+  },
+  {
+    "id": 29,
+    "title": "\uCEEC\uB7FC\uBCC4 \uC0C9\uC0C1 \uBCC0\uACBD",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-14T00:00:00",
+    "completedDate": "2025-11-14T09:13:57.5168261+09:00",
+    "content": "\uCEEC\uB7FC\uBCC4 \uC0C9\uC0C1 -\u003E \uD3D0\uAE30\r\n\uCEEC\uB7FC\uBCC4 \uB9C8\uAC10 \uC704\uD5D8\uB3C4 \uB3D9\uADF8\uB77C\uBBF8\uB85C \uCE74\uB4DC \uC624\uB978\uCABD \uC0C1\uB2E8\uC5D0 \uD45C\uC2DC \uC608\uC815",
+    "order": 4,
+    "isArchived": false
+  },
+  {
+    "id": 30,
+    "title": "\uBCF4\uAD00\uB41C \uCE74\uB4DC \uBCF4\uAE30 \uAD6C\uD604",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "UI",
+      "Data"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-13T00:00:00",
+    "completedDate": "2025-11-14T09:13:15.1171211+09:00",
+    "content": "\uBCF4\uAD00\uD568 \uBC84\uD2BC\uC73C\uB85C \uD31D\uC5C5\uCC3D \uAD6C\uD604",
+    "order": 3,
+    "isArchived": false
+  },
+  {
+    "id": 31,
+    "title": "\uC571 \uC2E4\uD589 \uC2DC 30\uC77C \uC9C0\uB09C Done \uCE74\uB4DC \uD544\uD130\uB9C1",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-14T00:00:00",
+    "completedDate": "2025-11-14T09:13:08.1307397+09:00",
+    "content": "\uC571 \uC2E4\uD589 \uC2DC 30\uC77C \uC9C0\uB09C Done \uCE74\uB4DC \uD544\uD130\uB9C1\r\n- \uD604\uC7AC \uC6D0\uD65C\uD55C \uD14C\uC2A4\uD2B8\uB97C \uC704\uD574 1\uC77C\uB85C \uC801\uC6A9",
+    "order": 8,
+    "isArchived": true
+  },
+  {
+    "id": 32,
+    "title": "\uCE74\uB4DC \uC0C1\uD0DC\uAC00 Done \uC774\uBA74 \uC644\uB8CC \uB0A0\uC9DC \uC790\uB3D9 \uAE30\uB85D",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Backend"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-14T00:00:00",
+    "completedDate": "2025-11-13T13:47:44.7800506+09:00",
+    "content": "\uCE74\uB4DC \uC0C1\uD0DC\uAC00 Done \uC774\uBA74 \uC644\uB8CC \uB0A0\uC9DC \uC790\uB3D9 \uAE30\uB85D",
+    "order": 16,
+    "isArchived": true
+  },
+  {
+    "id": 34,
+    "title": "\uB370\uC774\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Data"
+    ],
+    "status": "Done",
+    "deadline": "2025-11-14T10:31:58.6932202+09:00",
+    "completedDate": "2025-11-14T11:32:46.6439875+09:00",
+    "content": "\uD504\uB85C\uADF8\uB7A8 \uB0B4\uBD80 \uB370\uC774\uD130 \uCD08\uAE30\uD654",
+    "order": 6,
+    "isArchived": true
+  },
+  {
+    "id": 35,
+    "title": "board \uBD88\uB7EC\uC624\uAE30 \uAE30\uB2A5",
+    "pic": "\uCD5C\uC774\uC2B9\uC6B0",
+    "tags": [
+      "Data"
+    ],
+    "status": "InProgress",
+    "deadline": "2025-11-14T11:31:36.9433616+09:00",
+    "completedDate": null,
+    "content": "\uAE30\uC874 board \uD639\uC740 back-up \uBCF4\uB4DC \uBD88\uB7EC\uC624\uB294 \uAE30\uB2A5",
+    "order": 2,
+    "isArchived": false
+  }
+]

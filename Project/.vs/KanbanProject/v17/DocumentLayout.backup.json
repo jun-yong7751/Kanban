@@ -1,0 +1,530 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|c:\\users\\user\\onedrive\\desktop\\kanban\\project\\kanbanproject\\views\\editpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\editpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|c:\\users\\user\\onedrive\\desktop\\kanban\\project\\kanbanproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\models\\boardcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\models\\boardcard.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\repository\\appsettingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\repository\\appsettingrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\editviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\viewmodels\\archiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\archiveviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\viewmodels\\archivesettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\archivesettingsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\media\\droplineadorner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\media\\droplineadorner.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\models\\cardlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\models\\cardlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\repository\\isettingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\repository\\isettingsrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\repository\\iboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\repository\\iboardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\repository\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\repository\\filerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\archivepopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\archivepopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\archivepopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\archivepopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\popupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\popupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\ipopupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\ipopupservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\idialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\icardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\icardfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\icardfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\cardsortservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\cardsortservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\services\\cardfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\services\\cardfilterservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\editpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\editpopup.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\archivesettings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\archivesettings.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\viewmodels\\logviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\viewmodels\\logviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\logpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\logpopup.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\kanbanproject\\views\\archivesettings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{06DD5E89-E597-487D-AD01-07661A9F30BB}|KanbanProject\\KanbanProject.csproj|solutionrelative:kanbanproject\\views\\archivesettings.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 188,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EditPopup.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\EditPopup.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\EditPopup.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\EditPopup.xaml",
+              "RelativeToolTip": "KanbanProject\\Views\\EditPopup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-03T04:18:05.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAN4AAAAAAAAAAAAAAOgAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:37:09.645Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppSettingRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\AppSettingRepository.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Repository\\AppSettingRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\AppSettingRepository.cs",
+              "RelativeToolTip": "KanbanProject\\Repository\\AppSettingRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:51:37.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "KanbanProject\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T08:21:37.206Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CardService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\CardService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\CardService.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:38.067Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "KanbanProject\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T23:49:10.863Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IBoardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\IBoardRepository.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Repository\\IBoardRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\IBoardRepository.cs",
+              "RelativeToolTip": "KanbanProject\\Repository\\IBoardRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:45:49.089Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "FileRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\FileRepository.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Repository\\FileRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\FileRepository.cs",
+              "RelativeToolTip": "KanbanProject\\Repository\\FileRepository.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:45:45.161Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ArchiveSettings.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchiveSettings.xaml.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\ArchiveSettings.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchiveSettings.xaml.cs",
+              "RelativeToolTip": "KanbanProject\\Views\\ArchiveSettings.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:45:45.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CardLog.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Models\\CardLog.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Models\\CardLog.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Models\\CardLog.cs",
+              "RelativeToolTip": "KanbanProject\\Models\\CardLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:59:54.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BoardCard.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Models\\BoardCard.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Models\\BoardCard.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Models\\BoardCard.cs",
+              "RelativeToolTip": "KanbanProject\\Models\\BoardCard.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAxwCcAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-21T08:41:05.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "EditViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\EditViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\EditViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\EditViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\EditViewModel.cs",
+              "ViewState": "AgIAAEkAAAAAAAAAAAAUwGcAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:37:07.503Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:37:04.334Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ArchiveViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\ArchiveViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\ArchiveViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\ArchiveViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\ArchiveViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:36:59.707Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ArchiveSettingsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\ArchiveSettingsViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\ArchiveSettingsViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\ArchiveSettingsViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\ArchiveSettingsViewModel.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAIwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:52.911Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "KanbanProject\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAuwBkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T07:12:47.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ISettingsRepository.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\ISettingsRepository.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Repository\\ISettingsRepository.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Repository\\ISettingsRepository.cs",
+              "RelativeToolTip": "KanbanProject\\Repository\\ISettingsRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T07:45:50.541Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DropLineAdorner.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Media\\DropLineAdorner.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Media\\DropLineAdorner.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Media\\DropLineAdorner.cs",
+              "RelativeToolTip": "KanbanProject\\Media\\DropLineAdorner.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-12T08:37:36.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\App.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\App.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\App.xaml",
+              "RelativeToolTip": "KanbanProject\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-23T08:25:25.001Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "EditPopup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\EditPopup.xaml.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\EditPopup.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\EditPopup.xaml.cs",
+              "RelativeToolTip": "KanbanProject\\Views\\EditPopup.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvw0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:45:54.861Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "ArchivePopup.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchivePopup.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\ArchivePopup.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchivePopup.xaml",
+              "RelativeToolTip": "KanbanProject\\Views\\ArchivePopup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-11T02:15:45.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ArchivePopup.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchivePopup.xaml.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\ArchivePopup.xaml.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchivePopup.xaml.cs",
+              "RelativeToolTip": "KanbanProject\\Views\\ArchivePopup.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T08:45:43.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "PopupService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\PopupService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\PopupService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\PopupService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\PopupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:46.243Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IPopupService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\IPopupService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\IPopupService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\IPopupService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\IPopupService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:45.618Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "IDialogService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\IDialogService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\IDialogService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\IDialogService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\IDialogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:45.111Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ICardFilterService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\ICardFilterService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\ICardFilterService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\ICardFilterService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\ICardFilterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:44.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CardFilterService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardFilterService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\CardFilterService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardFilterService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\CardFilterService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:39.085Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CardSortService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardSortService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\CardSortService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\CardSortService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\CardSortService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:30.505Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ICardService.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\ICardService.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\Services\\ICardService.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Services\\ICardService.cs",
+              "RelativeToolTip": "KanbanProject\\Services\\ICardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-11T00:57:25.535Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LogViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\LogViewModel.cs",
+              "RelativeDocumentMoniker": "KanbanProject\\ViewModels\\LogViewModel.cs",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\ViewModels\\LogViewModel.cs",
+              "RelativeToolTip": "KanbanProject\\ViewModels\\LogViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvwAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-10T06:37:08.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ArchiveSettings.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchiveSettings.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\ArchiveSettings.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\ArchiveSettings.xaml",
+              "RelativeToolTip": "KanbanProject\\Views\\ArchiveSettings.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T03:44:24.217Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "LogPopup.xaml",
+              "DocumentMoniker": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\LogPopup.xaml",
+              "RelativeDocumentMoniker": "KanbanProject\\Views\\LogPopup.xaml",
+              "ToolTip": "C:\\Users\\USER\\OneDrive\\Desktop\\Kanban\\Project\\KanbanProject\\Views\\LogPopup.xaml",
+              "RelativeToolTip": "KanbanProject\\Views\\LogPopup.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-11-21T02:22:30.712Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

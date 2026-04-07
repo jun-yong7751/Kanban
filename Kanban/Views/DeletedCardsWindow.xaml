@@ -1,0 +1,27 @@
+﻿<Window x:Class="Kanban.Views.DeletedCardsWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kanban.Views"
+        mc:Ignorable="d"
+        Title="삭제 이력" Height="600" Width="900" WindowStartupLocation="CenterOwner">
+
+    <Grid Margin="12">
+        <DataGrid ItemsSource="{Binding DeletedCards}"
+                  AutoGenerateColumns="False"
+                  IsReadOnly="True"
+                  CanUserAddRows="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="ID" Binding="{Binding Id}" Width="70"/>
+                <DataGridTextColumn Header="제목" Binding="{Binding Title}" Width="180"/>
+                <DataGridTextColumn Header="담당자" Binding="{Binding Assignee}" Width="120"/>
+                <DataGridTextColumn Header="직급" Binding="{Binding AuthorRankText}" Width="100"/>
+                <DataGridTextColumn Header="설명" Binding="{Binding Description}" Width="220"/>
+                <DataGridTextColumn Header="시작일" Binding="{Binding StartDate}" Width="120"/>
+                <DataGridTextColumn Header="마감일" Binding="{Binding DueDate}" Width="120"/>
+                <DataGridTextColumn Header="태그" Binding="{Binding TagsText}" Width="140"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>

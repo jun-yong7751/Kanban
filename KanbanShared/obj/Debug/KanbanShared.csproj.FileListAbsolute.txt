@@ -1,0 +1,6 @@
+C:\Kanban\KanbanShared\bin\Debug\KanbanShared.dll
+C:\Kanban\KanbanShared\bin\Debug\KanbanShared.pdb
+C:\Kanban\KanbanShared\obj\Debug\KanbanShared.csproj.AssemblyReference.cache
+C:\Kanban\KanbanShared\obj\Debug\KanbanShared.csproj.CoreCompileInputs.cache
+C:\Kanban\KanbanShared\obj\Debug\KanbanShared.dll
+C:\Kanban\KanbanShared\obj\Debug\KanbanShared.pdb

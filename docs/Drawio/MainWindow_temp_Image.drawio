@@ -1,0 +1,115 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram name="페이지-1" id="0VenN1yPz-OF_eMuqsBP">
+    <mxGraphModel dx="1426" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-1" value="MainWindow" style="swimlane;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="64" y="70" width="700" height="620" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-16" value="" style="group" vertex="1" connectable="0" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="19" y="70" width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-2" value="" style="rounded=1;whiteSpace=wrap;html=1;glass=1;fillColor=none;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-5" value="To-Do" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="67" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-7" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="12" y="40" width="170" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-8" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="22" y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-9" value="Title" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="28" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-12" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="152" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-14" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="138" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-15" value="Name" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-16">
+          <mxGeometry x="28" y="80" width="94" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-17" value="" style="group" vertex="1" connectable="0" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="253" y="70" width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-18" value="" style="rounded=1;whiteSpace=wrap;html=1;glass=1;fillColor=none;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-19" value="In Progress" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="64" width="66" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-20" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="12" y="40" width="170" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-21" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="22" y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-22" value="Title" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="28" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-23" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="152" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-24" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="138" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-25" value="Name" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-17">
+          <mxGeometry x="28" y="80" width="94" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-26" value="" style="group" vertex="1" connectable="0" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="487" y="70" width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-27" value="" style="rounded=1;whiteSpace=wrap;html=1;glass=1;fillColor=none;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry width="194" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-28" value="Done" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="67" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-29" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="12" y="40" width="170" height="460" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-30" value="" style="rounded=1;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="22" y="50" width="150" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-31" value="Title" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="28" y="50" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-32" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="152" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-33" value="" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="138" y="90" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-34" value="Name" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-26">
+          <mxGeometry x="28" y="80" width="94" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-39" value="" style="shape=cross;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="656" y="30" width="40" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-40" value="Search bar" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="524" y="35" width="120" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-41" value="Tag List" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="376" y="35" width="140" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-42" value="Frontend&amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp; &amp;nbsp;✅" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-41">
+          <mxGeometry y="30" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-43" value="Backend" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-41">
+          <mxGeometry y="60" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-44" value="None" style="text;strokeColor=default;fillColor=default;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-41">
+          <mxGeometry y="90" width="140" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="TALW6Es-hL2fdgBosiiJ-45" value="Saving.." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" vertex="1" parent="TALW6Es-hL2fdgBosiiJ-1">
+          <mxGeometry x="636" y="590" width="60" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

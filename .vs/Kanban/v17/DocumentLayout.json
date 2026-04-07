@@ -1,0 +1,1203 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Kanban\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\network\\tcpjsonclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\network\\tcpjsonclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|c:\\kanban\\kanban\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\messages\\messageenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\messages\\messageenvelope.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\enums\\userrank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\enums\\userrank.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\enums\\cardstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\enums\\cardstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\converters\\booleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\converters\\booleantovisibilityconverter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\repositories\\cardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\repositories\\cardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\packages.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\mainviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\network\\tcpjsonserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\network\\tcpjsonserver.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\services\\cardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\handlers\\messagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\handlers\\messagehandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\services\\adminservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\getcardsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\getcardsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\getdeletedcardsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\getdeletedcardsresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\deletecardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\deletecardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\models\\cardlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\models\\cardlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\models\\cardmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\models\\serversettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\models\\serversettings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\models\\usermodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\logsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\logsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\deletedcardsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\deletedcardsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\cardserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\cardserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\repositories\\cardlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\repositories\\cardlogrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\models\\cardlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\models\\cardlogmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\getcardlogsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\getcardlogsresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\cardlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\cardlogdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\pendinguseritemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\pendinguseritemviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\adminserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\adminserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\pendingusersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\pendingusersviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\loginviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\loginresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\loginrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\updatecardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\updatecardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\createcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\createcardresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\basicresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\basicresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\updatecardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\updatecardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\createcardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\createcardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\authserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\authserverservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\carddto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\deletecardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\deletecardrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\pendinguserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\pendinguserdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\pendingusersresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\pendingusersresponsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\registerrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\registerviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\boardeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\boardeditwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\deletedcardswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\deletedcardswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\deletedcardswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\deletedcardswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\logswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\logswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\logswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\logswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\registerwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\pendinguserswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\pendinguserswindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\pendinguserswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\pendinguserswindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\registerwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\boardeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\boardeditwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\dialogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\boardeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\boardeditviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|C:\\Kanban\\kanbanserver\\repositories\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AD1804CB-F484-47D2-89A3-8E35E240C499}|KanbanServer\\KanbanServer.csproj|solutionrelative:kanbanserver\\repositories\\db.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\commands\\relaycommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|C:\\Kanban\\kanbanshared\\dtos\\approveuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CF6915EC-261F-4036-889B-6DEDEE36CBC7}|KanbanShared\\KanbanShared.csproj|solutionrelative:kanbanshared\\dtos\\approveuserrequestdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\usersession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\services\\permissionservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|C:\\Kanban\\kanban\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{216408FA-6D7F-4749-A27F-7CE4BF16C388}|Kanban\\Kanban.csproj|solutionrelative:kanban\\viewmodels\\baseviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 297,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\MainWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\MainWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-23T08:23:15.621Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MessageEnvelope.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\Messages\\MessageEnvelope.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\Messages\\MessageEnvelope.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\Messages\\MessageEnvelope.cs",
+              "RelativeToolTip": "KanbanShared\\Messages\\MessageEnvelope.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:04:17.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "TcpJsonClient.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Network\\TcpJsonClient.cs",
+              "RelativeDocumentMoniker": "Kanban\\Network\\TcpJsonClient.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Network\\TcpJsonClient.cs",
+              "RelativeToolTip": "Kanban\\Network\\TcpJsonClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:09:37.111Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "BooleanToVisibilityConverter.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Converters\\BooleanToVisibilityConverter.cs",
+              "RelativeDocumentMoniker": "Kanban\\Converters\\BooleanToVisibilityConverter.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Converters\\BooleanToVisibilityConverter.cs",
+              "RelativeToolTip": "Kanban\\Converters\\BooleanToVisibilityConverter.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADwvxIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:11:21.238Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MessageHandler.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Handlers\\MessageHandler.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Handlers\\MessageHandler.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Handlers\\MessageHandler.cs",
+              "RelativeToolTip": "KanbanServer\\Handlers\\MessageHandler.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAUwCoAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:27:08.012Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\App.xaml",
+              "RelativeDocumentMoniker": "Kanban\\App.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\App.xaml",
+              "RelativeToolTip": "Kanban\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T05:32:50.362Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CardRepository.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Repositories\\CardRepository.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Repositories\\CardRepository.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Repositories\\CardRepository.cs",
+              "RelativeToolTip": "KanbanServer\\Repositories\\CardRepository.cs",
+              "ViewState": "AgIAAFgBAAAAAAAAAAAUwGYBAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:12:50.03Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "KanbanServer\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAQwN4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:38:24.564Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CardStatus.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\Enums\\CardStatus.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\Enums\\CardStatus.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\Enums\\CardStatus.cs",
+              "RelativeToolTip": "KanbanShared\\Enums\\CardStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:03:46.064Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserRank.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\Enums\\UserRank.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\Enums\\UserRank.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\Enums\\UserRank.cs",
+              "RelativeToolTip": "KanbanShared\\Enums\\UserRank.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:03:08.886Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\App.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\App.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\App.xaml.cs",
+              "RelativeToolTip": "Kanban\\App.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T02:30:44.62Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\App.config",
+              "RelativeDocumentMoniker": "Kanban\\App.config",
+              "ToolTip": "C:\\Kanban\\Kanban\\App.config",
+              "RelativeToolTip": "Kanban\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-03T05:53:27.645Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MainViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\MainViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\MainViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\MainViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\MainViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0CAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:08:18.502Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "PermissionService.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Services\\PermissionService.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Services\\PermissionService.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Services\\PermissionService.cs",
+              "RelativeToolTip": "KanbanServer\\Services\\PermissionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:59:41.63Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CardService.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Services\\CardService.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Services\\CardService.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Services\\CardService.cs",
+              "RelativeToolTip": "KanbanServer\\Services\\CardService.cs",
+              "ViewState": "AgIAAJEAAAAAAAAAAAAUwAwAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:13:30.873Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TcpJsonServer.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Network\\TcpJsonServer.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Network\\TcpJsonServer.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Network\\TcpJsonServer.cs",
+              "RelativeToolTip": "KanbanServer\\Network\\TcpJsonServer.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAIwCgAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:26:18.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "packages.config",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\packages.config",
+              "RelativeDocumentMoniker": "Kanban\\packages.config",
+              "ToolTip": "C:\\Kanban\\Kanban\\packages.config",
+              "RelativeToolTip": "Kanban\\packages.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-03-17T00:36:14.939Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AdminService.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Services\\AdminService.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Services\\AdminService.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Services\\AdminService.cs",
+              "RelativeToolTip": "KanbanServer\\Services\\AdminService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAuwA0AAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:31:41.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Services\\AuthService.cs",
+              "RelativeToolTip": "KanbanServer\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T02:41:54.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Program.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Program.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Program.cs",
+              "RelativeToolTip": "KanbanServer\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T07:49:15.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GetCardsResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\GetCardsResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\GetCardsResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\GetCardsResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\GetCardsResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:10:02.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CardModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Models\\CardModel.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Models\\CardModel.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Models\\CardModel.cs",
+              "RelativeToolTip": "KanbanServer\\Models\\CardModel.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAiwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:11:35.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "GetDeletedCardsResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\GetDeletedCardsResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\GetDeletedCardsResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\GetDeletedCardsResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\GetDeletedCardsResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:01:56.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DeleteCardResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\DeleteCardResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\DeleteCardResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\DeleteCardResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\DeleteCardResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:54:45.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CardModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Models\\CardModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\Models\\CardModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Models\\CardModel.cs",
+              "RelativeToolTip": "Kanban\\Models\\CardModel.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwEMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:45:38.44Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CardLogModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Models\\CardLogModel.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Models\\CardLogModel.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Models\\CardLogModel.cs",
+              "RelativeToolTip": "KanbanServer\\Models\\CardLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:50:28.692Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ServerSettings.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Models\\ServerSettings.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Models\\ServerSettings.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Models\\ServerSettings.cs",
+              "RelativeToolTip": "KanbanServer\\Models\\ServerSettings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:27:30.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "UserModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Models\\UserModel.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Models\\UserModel.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Models\\UserModel.cs",
+              "RelativeToolTip": "KanbanServer\\Models\\UserModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:16:24.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "LogsViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\LogsViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\LogsViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\LogsViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\LogsViewModel.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFUAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T01:34:54.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DeletedCardsViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\DeletedCardsViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\DeletedCardsViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\DeletedCardsViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\DeletedCardsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:31:05.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "CardServerService.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\CardServerService.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\CardServerService.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\CardServerService.cs",
+              "RelativeToolTip": "Kanban\\Services\\CardServerService.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAgwF0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T07:34:58.252Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CardLogRepository.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Repositories\\CardLogRepository.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Repositories\\CardLogRepository.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Repositories\\CardLogRepository.cs",
+              "RelativeToolTip": "KanbanServer\\Repositories\\CardLogRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:51:02.892Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CardLogModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Models\\CardLogModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\Models\\CardLogModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Models\\CardLogModel.cs",
+              "RelativeToolTip": "Kanban\\Models\\CardLogModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T06:45:27.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "GetCardLogsResponse.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\GetCardLogsResponse.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\GetCardLogsResponse.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\GetCardLogsResponse.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\GetCardLogsResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:52:14.777Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CardLogDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\CardLogDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\CardLogDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\CardLogDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\CardLogDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T08:51:47.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PendingUserItemViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\PendingUserItemViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\PendingUserItemViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\PendingUserItemViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\PendingUserItemViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAADwvycAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:13:07.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AdminServerService.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\AdminServerService.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\AdminServerService.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\AdminServerService.cs",
+              "RelativeToolTip": "Kanban\\Services\\AdminServerService.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAgwHgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:08:46.799Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PendingUsersViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\PendingUsersViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\PendingUsersViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\PendingUsersViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\PendingUsersViewModel.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAgwGEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:17:35.532Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "LoginViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\LoginViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\LoginViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\LoginViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\LoginViewModel.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAA1wHAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:01:03.85Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "LoginResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\LoginResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\LoginResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\LoginResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\LoginResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:12:27.995Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LoginRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\LoginRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\LoginRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\LoginRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\LoginRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:11:05.748Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "UpdateCardResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\UpdateCardResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\UpdateCardResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\UpdateCardResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\UpdateCardResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:43:54.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateCardResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\CreateCardResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\CreateCardResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\CreateCardResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\CreateCardResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:13:39.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "BasicResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\BasicResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\BasicResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\BasicResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\BasicResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:13:18.958Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "UpdateCardRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\UpdateCardRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\UpdateCardRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\UpdateCardRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\UpdateCardRequestDto.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:42:38.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CreateCardRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\CreateCardRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\CreateCardRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\CreateCardRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\CreateCardRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:12:47.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "AuthServerService.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\AuthServerService.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\AuthServerService.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\AuthServerService.cs",
+              "RelativeToolTip": "Kanban\\Services\\AuthServerService.cs",
+              "ViewState": "AgIAACwAAAAAAAAAAAAgwFcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:58:16.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "CardDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\CardDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\CardDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\CardDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\CardDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:13:01.378Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "DeleteCardRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\DeleteCardRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\DeleteCardRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\DeleteCardRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\DeleteCardRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T08:54:14.745Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "PendingUserDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\PendingUserDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\PendingUserDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\PendingUserDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\PendingUserDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:25:14.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "PendingUsersResponseDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\PendingUsersResponseDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\PendingUsersResponseDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\PendingUsersResponseDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\PendingUsersResponseDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:28:08.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "RegisterRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\RegisterRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\RegisterRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\RegisterRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\RegisterRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-06T08:12:50.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "RegisterViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\RegisterViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\RegisterViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\RegisterViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\RegisterViewModel.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAcwBUAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:45:44.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "BoardEditWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\BoardEditWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\BoardEditWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\BoardEditWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\BoardEditWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T08:54:08.975Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DeletedCardsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\DeletedCardsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\DeletedCardsWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\DeletedCardsWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\DeletedCardsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T00:45:04.7Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "DeletedCardsWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\DeletedCardsWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\DeletedCardsWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\DeletedCardsWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\DeletedCardsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T00:38:46.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T01:39:33.277Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "LogsWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\LogsWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\LogsWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\LogsWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\LogsWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBIAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T04:55:25.793Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "LogsWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\LogsWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\LogsWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\LogsWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\LogsWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T06:28:45.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\MainWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T00:43:19.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "RegisterWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\RegisterWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\RegisterWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\RegisterWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\RegisterWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T02:19:13.28Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "PendingUsersWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\PendingUsersWindow.xaml.cs",
+              "RelativeDocumentMoniker": "Kanban\\Views\\PendingUsersWindow.xaml.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\PendingUsersWindow.xaml.cs",
+              "RelativeToolTip": "Kanban\\Views\\PendingUsersWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:36:48.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "PendingUsersWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\PendingUsersWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\PendingUsersWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\PendingUsersWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\PendingUsersWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T04:28:47.864Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "RegisterWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\RegisterWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\RegisterWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\RegisterWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\RegisterWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T02:16:28.35Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "BoardEditWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\BoardEditWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\BoardEditWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\BoardEditWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\BoardEditWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-02-25T05:08:08.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "Kanban\\Views\\LoginWindow.xaml",
+              "ToolTip": "C:\\Kanban\\Kanban\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "Kanban\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-03-10T01:03:03.872Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "RelayCommand.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Commands\\RelayCommand.cs",
+              "RelativeDocumentMoniker": "Kanban\\Commands\\RelayCommand.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Commands\\RelayCommand.cs",
+              "RelativeToolTip": "Kanban\\Commands\\RelayCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T01:34:54.688Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "UserSession.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\UserSession.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\UserSession.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\UserSession.cs",
+              "RelativeToolTip": "Kanban\\Services\\UserSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T04:53:38.361Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "DialogService.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\DialogService.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\DialogService.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\DialogService.cs",
+              "RelativeToolTip": "Kanban\\Services\\DialogService.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAkwEwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-04T04:46:27.18Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "BoardEditViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\BoardEditViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\BoardEditViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\BoardEditViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\BoardEditViewModel.cs",
+              "ViewState": "AgIAAKMAAAAAAAAAAAAQwLcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T01:34:54.759Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "Db.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanServer\\Repositories\\Db.cs",
+              "RelativeDocumentMoniker": "KanbanServer\\Repositories\\Db.cs",
+              "ToolTip": "C:\\Kanban\\KanbanServer\\Repositories\\Db.cs",
+              "RelativeToolTip": "KanbanServer\\Repositories\\Db.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:19:21.821Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "PermissionService.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\Services\\PermissionService.cs",
+              "RelativeDocumentMoniker": "Kanban\\Services\\PermissionService.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\Services\\PermissionService.cs",
+              "RelativeToolTip": "Kanban\\Services\\PermissionService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T06:20:16.642Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ApproveUserRequestDto.cs",
+              "DocumentMoniker": "C:\\Kanban\\KanbanShared\\DTOs\\ApproveUserRequestDto.cs",
+              "RelativeDocumentMoniker": "KanbanShared\\DTOs\\ApproveUserRequestDto.cs",
+              "ToolTip": "C:\\Kanban\\KanbanShared\\DTOs\\ApproveUserRequestDto.cs",
+              "RelativeToolTip": "KanbanShared\\DTOs\\ApproveUserRequestDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T06:30:14.876Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "BaseViewModel.cs",
+              "DocumentMoniker": "C:\\Kanban\\Kanban\\ViewModels\\BaseViewModel.cs",
+              "RelativeDocumentMoniker": "Kanban\\ViewModels\\BaseViewModel.cs",
+              "ToolTip": "C:\\Kanban\\Kanban\\ViewModels\\BaseViewModel.cs",
+              "RelativeToolTip": "Kanban\\ViewModels\\BaseViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-25T08:24:30.633Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

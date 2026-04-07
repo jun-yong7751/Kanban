@@ -1,0 +1,88 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="28.2.9">
+  <diagram name="페이지-1" id="AXuJKvy27MowHjLoculb">
+    <mxGraphModel dx="1251" dy="660" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-1" value="EditPopup" style="swimlane;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+          <mxGeometry x="164" y="110" width="500" height="600" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-2" value="&lt;font style=&quot;font-size: 20px;&quot;&gt;제목을 입력하시오.&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="6" y="30" width="364" height="40" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-3" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;상태:&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="6" y="70" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-8" value="" style="group" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1" connectable="0">
+          <mxGeometry x="46" y="70" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-5" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;To-Do&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-8" vertex="1">
+          <mxGeometry width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-7" value="" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.radioButton2;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;gradientColor=#DEDEDE;fillColor=#EDEDED;checked=0;spacing=5;checkedFill=#0085FC;checkedStroke=#ffffff;sketch=0;" parent="0jgV-XtDnkbxgw62cs1Q-8" vertex="1">
+          <mxGeometry x="50" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-13" value="" style="group" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1" connectable="0">
+          <mxGeometry x="226" y="70" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-14" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;Done&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-13" vertex="1">
+          <mxGeometry width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-15" value="" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.radioButton2;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;gradientColor=#DEDEDE;fillColor=#EDEDED;checked=0;spacing=5;checkedFill=#0085FC;checkedStroke=#ffffff;sketch=0;" parent="0jgV-XtDnkbxgw62cs1Q-13" vertex="1">
+          <mxGeometry x="50" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-18" value="" style="group" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1" connectable="0">
+          <mxGeometry x="120" y="70" width="92" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-11" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;In-Progress&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-18" vertex="1">
+          <mxGeometry width="82" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-12" value="" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.radioButton2;labelPosition=right;verticalLabelPosition=middle;align=left;verticalAlign=middle;gradientColor=light-dark(#4CFF00,#00FF00);fillColor=light-dark(#4CFF00,#00FF00);checked=0;spacing=5;checkedFill=#0085FC;checkedStroke=#ffffff;sketch=0;" parent="0jgV-XtDnkbxgw62cs1Q-18" vertex="1">
+          <mxGeometry x="82" y="10" width="10" height="10" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-19" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;담당자:&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="6" y="100" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-20" value="&lt;span style=&quot;font-size: 14px;&quot;&gt;담당자를 입력하시오.&lt;/span&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="56" y="100" width="144" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-22" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;태그:&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="6" y="130" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-27" value="&lt;font style=&quot;font-size: 8px;&quot;&gt;Frontend x&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="166" y="135" width="44" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-28" value="&lt;font style=&quot;font-size: 11px;&quot;&gt;Tag ComboBox&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="46" y="135" width="94" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-30" value="+" style="rounded=0;whiteSpace=wrap;html=1;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="146" y="137.5" width="15" height="15" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-33" value="저장" style="rounded=0;whiteSpace=wrap;html=1;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="406" y="570" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-34" value="취소" style="rounded=0;whiteSpace=wrap;html=1;" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1">
+          <mxGeometry x="450" y="570" width="40" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-36" value="" style="group" parent="0jgV-XtDnkbxgw62cs1Q-1" vertex="1" connectable="0">
+          <mxGeometry x="6" y="170" width="484" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-32" value="&lt;div style=&quot;&quot;&gt;&lt;br&gt;&lt;/div&gt;" style="rounded=0;whiteSpace=wrap;html=1;align=left;" parent="0jgV-XtDnkbxgw62cs1Q-36" vertex="1">
+          <mxGeometry y="20" width="484" height="370" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-35" value="본문을 입력하시오." style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-36" vertex="1">
+          <mxGeometry x="10" y="30" width="164" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-37" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;마감일:&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-36" vertex="1">
+          <mxGeometry y="-10" width="60" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="0jgV-XtDnkbxgw62cs1Q-38" value="&lt;font style=&quot;font-size: 14px;&quot;&gt;2025-11-06&lt;/font&gt;" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" parent="0jgV-XtDnkbxgw62cs1Q-36" vertex="1">
+          <mxGeometry x="50" y="-10" width="80" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="BsiyAGuYQucplZ7YaOBr-1" value="&lt;span style=&quot;font-size: 8px;&quot;&gt;Backend&amp;nbsp; x&lt;/span&gt;" style="rounded=1;whiteSpace=wrap;html=1;align=left;" vertex="1" parent="0jgV-XtDnkbxgw62cs1Q-1">
+          <mxGeometry x="216" y="135" width="44" height="20" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

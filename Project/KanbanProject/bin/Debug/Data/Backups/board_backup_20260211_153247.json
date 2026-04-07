@@ -1,0 +1,599 @@
+[
+  {
+    "IsArchived": true,
+    "Id": 1,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "BoardCard \uD074\uB798\uC2A4 \uC815\uC758",
+    "Tags": [
+      "Core"
+    ],
+    "Deadline": "2025-11-07T00:00:00",
+    "CompletedDate": "2025-11-13T17:49:51.671035+09:00",
+    "Content": "BoardCard \uD074\uB798\uC2A4 \uC815\uC758\r\n- \uC0AC\uC6A9\uC790 \uC815\uC758 \uC815\uB82C(\uB4DC\uB798\uADF8) \uC704\uD55C order \uBCC0\uC218 \uCD94\uAC00\r\n- \uBCF4\uAD00\uD568 \uAE30\uB2A5\uC744 \uC704\uD574 isArchived \uBCC0\uC218 \uCD94\uAC00",
+    "Order": 1
+  },
+  {
+    "IsArchived": true,
+    "Id": 2,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "MainViewModel \uC0DD\uC131",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-07T00:00:00",
+    "CompletedDate": "2025-11-17T16:59:29.8478371+09:00",
+    "Content": "MainViewModel \uC0DD\uC131 \uBC0F ObservableCollection \uC5F0\uACB0",
+    "Order": 0
+  },
+  {
+    "IsArchived": true,
+    "Id": 3,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "MainWindow \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-07T00:00:00",
+    "CompletedDate": "2025-11-17T16:58:18.9908053+09:00",
+    "Content": "\uC804\uCCB4 \uD504\uB808\uC784, \uD544\uD130/\uBCF4\uB4DC \uC601\uC5ED \uBC30\uCE58",
+    "Order": 2
+  },
+  {
+    "IsArchived": true,
+    "Id": 4,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uC571 \uC2DC\uC791 \uC2DC \uB370\uC774\uD130 \uB85C\uB4DC \uBC0F UI \uBC18\uC601",
+    "Tags": [
+      "Backend",
+      "Data"
+    ],
+    "Deadline": "2025-11-07T00:00:00",
+    "CompletedDate": "2025-11-13T13:21:39.1296603+09:00",
+    "Content": "\uC571 \uC2DC\uC791 \uC2DC \uB370\uC774\uD130 \uB85C\uB4DC \uBC0F UI \uBC18\uC601",
+    "Order": 16
+  },
+  {
+    "IsArchived": true,
+    "Id": 5,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "WPF \uD504\uB85C\uC81D\uD2B8 \uC0DD\uC131 \uBC0F \uAD6C\uC870 \uC138\uD305",
+    "Tags": [
+      "System"
+    ],
+    "Deadline": "2025-11-08T00:00:00",
+    "CompletedDate": "2025-11-17T16:59:55.277751+09:00",
+    "Content": "MVVM \uAE30\uBC18 \uD3F4\uB354 \uAD6C\uC870",
+    "Order": 21
+  },
+  {
+    "IsArchived": true,
+    "Id": 6,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB370\uC774\uD130 \uBCC0\uACBD \uAC10\uC9C0 \uBC0F \uC790\uB3D9 \uC800\uC7A5",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-08T00:00:00",
+    "CompletedDate": "2025-11-13T13:22:28.4742029+09:00",
+    "Content": "\uB370\uC774\uD130 \uBCC0\uACBD \uAC10\uC9C0 \uBC0F \uC790\uB3D9 \uC800\uC7A5",
+    "Order": 22
+  },
+  {
+    "IsArchived": true,
+    "Id": 7,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "FileRepository \uAD6C\uD604",
+    "Tags": [
+      "Data"
+    ],
+    "Deadline": "2025-11-08T00:00:00",
+    "CompletedDate": "2025-11-17T17:00:32.9290188+09:00",
+    "Content": "JSON \uAE30\uBC18, \uD30C\uC77C \uC785\uCD9C\uB825 \uC804\uB2F4",
+    "Order": 24
+  },
+  {
+    "IsArchived": true,
+    "Id": 8,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uCD94\uAC00/\uC0AD\uC81C \uAE30\uB2A5",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-08T00:00:00",
+    "CompletedDate": "2025-11-13T13:22:50.9938812+09:00",
+    "Content": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uCD94\uAC00/\uC0AD\uC81C \uAE30\uB2A5",
+    "Order": 26
+  },
+  {
+    "IsArchived": true,
+    "Id": 9,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCE74\uB4DC \uB4DC\uB798\uADF8 \uC774\uBCA4\uD2B8 \uBC14\uC778\uB529",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-09T00:00:00",
+    "CompletedDate": "2025-11-13T17:04:24.3026876+09:00",
+    "Content": "\uCE74\uB4DC \uB4DC\uB798\uADF8 \uC774\uBCA4\uD2B8 \uBC14\uC778\uB529",
+    "Order": 31
+  },
+  {
+    "IsArchived": true,
+    "Id": 10,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB4DC\uB86D \uC2DC Status \uBCC0\uACBD \uBC0F \uC800\uC7A5 \uCC98\uB9AC",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-09T00:00:00",
+    "CompletedDate": "2025-11-13T13:24:16.0102703+09:00",
+    "Content": "\uB4DC\uB86D \uC2DC Status \uBCC0\uACBD \uBC0F \uC800\uC7A5 \uCC98\uB9AC",
+    "Order": 33
+  },
+  {
+    "IsArchived": true,
+    "Id": 11,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD544\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-09T00:00:00",
+    "CompletedDate": "2025-11-17T17:15:21.2713183+09:00",
+    "Content": "\uD544\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC\uC73C\uB85C \uC804\uCCB4 \uCE74\uB4DC \uD45C\uC2DC",
+    "Order": 35
+  },
+  {
+    "IsArchived": true,
+    "Id": 12,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "3\uCEEC\uB7FC \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-09T00:00:00",
+    "CompletedDate": "2025-11-17T17:00:41.9586273+09:00",
+    "Content": "To-Do / In-Progress / Done 3\uCEEC\uB7FC \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "Order": 36
+  },
+  {
+    "IsArchived": true,
+    "Id": 13,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD31D\uC5C5\uC5D0\uC11C \uCE74\uB4DC \uC800\uC7A5/\uB2EB\uAE30 \uB85C\uC9C1 \uAD6C\uD604",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-10T00:00:00",
+    "CompletedDate": "2025-11-17T17:49:16.8728868+09:00",
+    "Content": "\uD31D\uC5C5\uC5D0\uC11C \uCE74\uB4DC \uC800\uC7A5/\uB2EB\uAE30 \uB85C\uC9C1 \uAD6C\uD604\r\n- \uC81C\uBAA9 \uB204\uB77D \uC2DC \uC800\uC7A5 \uC548\uB428 \uACBD\uACE0",
+    "Order": 25
+  },
+  {
+    "IsArchived": true,
+    "Id": 14,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD31D\uC5C5 \uD544\uB4DC \uAD6C\uC131",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-10T00:00:00",
+    "CompletedDate": "2025-11-17T17:16:06.1730535+09:00",
+    "Content": "\uD31D\uC5C5 \uB0B4 \uD0DC\uADF8 \uC678 \uD544\uB4DC \uAD6C\uC131 (\uB2F4\uB2F9\uC790, \uB9C8\uAC10\uC77C \uB4F1)",
+    "Order": 28
+  },
+  {
+    "IsArchived": true,
+    "Id": 15,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB9C8\uAC10\uC77C \uD544\uD130 \uAE30\uB2A5(\uAE30\uAC04 \uC870\uAC74)",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-10T00:00:00",
+    "CompletedDate": "2025-11-13T13:25:24.0193247+09:00",
+    "Content": "\uB9C8\uAC10\uC77C \uD544\uD130 \uAE30\uB2A5",
+    "Order": 29
+  },
+  {
+    "IsArchived": true,
+    "Id": 16,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD30C\uC77C \uC785\uCD9C\uB825 \uC608\uC678 \uCC98\uB9AC ",
+    "Tags": [
+      "Data"
+    ],
+    "Deadline": "2025-11-10T00:00:00",
+    "CompletedDate": "2025-11-17T17:16:31.3693989+09:00",
+    "Content": "\uD30C\uC77C \uC5C6\uC74C/\uC190\uC0C1 \uC2DC \uAE30\uBCF8 \uB370\uC774\uD130 \uC0DD\uC131",
+    "Order": 30
+  },
+  {
+    "IsArchived": true,
+    "Id": 17,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB2F4\uB2F9\uC790 \uD544\uD130 \uAE30\uB2A5(\uB2E8\uC21C \uBB38\uC790\uC5F4 \uBE44\uAD50)",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-11T00:00:00",
+    "CompletedDate": "2025-11-13T13:25:53.1302462+09:00",
+    "Content": "\uB2F4\uB2F9\uC790 \uD544\uD130 \uAE30\uB2A5",
+    "Order": 32
+  },
+  {
+    "IsArchived": true,
+    "Id": 18,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uC218\uC815 \uD31D\uC5C5",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-11T00:00:00",
+    "CompletedDate": "2025-11-17T17:17:19.2327817+09:00",
+    "Content": "- \uB9C8\uC6B0\uC2A4 \uB354\uBE14\uD074\uB9AD\uC2DC \uD31D\uC5C5\r\n- \uC218\uC815 \uD31D\uC5C5 \uC5F4\uAE30 \uBC0F \uC800\uC7A5 \uBC18\uC601",
+    "Order": 34
+  },
+  {
+    "IsArchived": true,
+    "Id": 19,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD0DC\uADF8 \uD544\uD130 \uAE30\uB2A5",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-11T00:00:00",
+    "CompletedDate": "2025-11-13T14:45:45.0985145+09:00",
+    "Content": "\uD0DC\uADF8 \uD544\uD130 \uAE30\uB2A5",
+    "Order": 23
+  },
+  {
+    "IsArchived": true,
+    "Id": 20,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uC0C8 \uCE74\uB4DC \uCD94\uAC00 \uAE30\uB2A5",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-11T00:00:00",
+    "CompletedDate": "2025-11-17T17:14:43.1128178+09:00",
+    "Content": "\u002B\uBC84\uD2BC \uD074\uB9AD \uC2DC \uD31D\uC5C5 \uD45C\uC2DC \uBC0F \uAE30\uBCF8 \uB808\uC774\uC544\uC6C3 \uAD6C\uC131",
+    "Order": 10
+  },
+  {
+    "IsArchived": true,
+    "Id": 21,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uBCF5\uD569 \uD544\uD130 \uC870\uD569 (\uD0DC\uADF8\u002B\uB2F4\uB2F9\uC790\u002B\uB9C8\uAC10\uC77C)",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-12T00:00:00",
+    "CompletedDate": "2025-11-14T09:14:29.6157893+09:00",
+    "Content": "\uBCF5\uD569 \uD544\uD130 \uC870\uD569",
+    "Order": 18
+  },
+  {
+    "IsArchived": true,
+    "Id": 22,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCE74\uB4DC \uC0AD\uC81C \uBC84\uD2BC",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-12T00:00:00",
+    "CompletedDate": "2025-11-17T16:59:05.3978123+09:00",
+    "Content": "\uC0AD\uC81C \uD655\uC778 \uB2E4\uC774\uC5BC\uB85C\uADF8 \uBC0F \uC0AD\uC81C \uCC98\uB9AC",
+    "Order": 37
+  },
+  {
+    "IsArchived": true,
+    "Id": 23,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCE74\uB4DC \uD15C\uD50C\uB9BF \uB514\uC790\uC778",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-12T00:00:00",
+    "CompletedDate": "2025-11-13T13:26:27.5683463+09:00",
+    "Content": "\uCE74\uB4DC \uD15C\uD50C\uB9BF \uB514\uC790\uC778",
+    "Order": 38
+  },
+  {
+    "IsArchived": true,
+    "Id": 25,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB4DC\uB798\uADF8 \uC911 \uC2DC\uAC01 \uD6A8\uACFC",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-13T00:00:00",
+    "CompletedDate": "2025-11-17T17:17:34.5321731+09:00",
+    "Content": "\uB4DC\uB798\uADF8 \uC911 \uC2DC\uAC01 \uD6A8\uACFC\r\n- Adorner\uB85C \uC120 \uADF8\uC5B4\uC11C \uB4DC\uB798\uADF8 \uC774\uB3D9\uB420 \uC704\uCE58 \uD45C\uC2DC",
+    "Order": 20
+  },
+  {
+    "IsArchived": true,
+    "Id": 28,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD1B5\uD569 \uD14C\uC2A4\uD2B8",
+    "Tags": [
+      "Test"
+    ],
+    "Deadline": "2025-11-20T00:00:00",
+    "CompletedDate": "2025-11-21T12:44:49.4457495+09:00",
+    "Content": "\uD1B5\uD569 \uD14C\uC2A4\uD2B8 \uAD00\uB828 \uC791\uC5C5\r\n- \uBC1C\uD45C \uD639\uC740 \uBC1C\uD45C \uC790\uB8CC\uC5D0 \uC4F0\uC77C \uB370\uC774\uD130 \uC0DD\uC131\r\n- \uAD6C\uD604\uD55C \uBAA8\uB4E0 \uAE30\uB2A5 \uC810\uAC80\r\n- \uC624\uB958 \uAC00\uB2A5\uD55C \uC0C1\uD669 \uC218\uC9D1 \uD6C4 \uAC80\uD1A0",
+    "Order": 0
+  },
+  {
+    "IsArchived": true,
+    "Id": 29,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCEEC\uB7FC\uBCC4 \uB9C8\uAC10 \uC784\uBC15 \uD45C\uC2DC",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-14T00:00:00",
+    "CompletedDate": "2025-11-14T09:13:57.5168261+09:00",
+    "Content": "\uCEEC\uB7FC\uBCC4 \uC0C9\uC0C1 -\u003E \uD3D0\uAE30\r\n\uCEEC\uB7FC\uBCC4 \uB9C8\uAC10 \uC704\uD5D8\uB3C4 \uB3D9\uADF8\uB77C\uBBF8\uB85C \uCE74\uB4DC \uC624\uB978\uCABD \uC0C1\uB2E8\uC5D0 \uD45C\uC2DC \uC608\uC815",
+    "Order": 14
+  },
+  {
+    "IsArchived": true,
+    "Id": 30,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uBCF4\uAD00\uB41C \uCE74\uB4DC \uBCF4\uAE30 \uAD6C\uD604",
+    "Tags": [
+      "UI",
+      "Data"
+    ],
+    "Deadline": "2025-11-13T00:00:00",
+    "CompletedDate": "2025-11-14T09:13:15.1171211+09:00",
+    "Content": "\uBCF4\uAD00\uD568 \uBC84\uD2BC\uC73C\uB85C \uD31D\uC5C5\uCC3D \uAD6C\uD604",
+    "Order": 13
+  },
+  {
+    "IsArchived": true,
+    "Id": 31,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "Done \uCE74\uB4DC \uC790\uB3D9 \uBCF4\uAD00",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-14T00:00:00",
+    "CompletedDate": "2025-11-17T17:18:03.5146843+09:00",
+    "Content": "\uC571 \uC2E4\uD589 \uC2DC 30\uC77C \uC9C0\uB09C Done \uCE74\uB4DC \uD544\uD130\uB9C1\r\n- \uD604\uC7AC \uC6D0\uD65C\uD55C \uD14C\uC2A4\uD2B8\uB97C \uC704\uD574 1\uC77C\uB85C \uC801\uC6A9",
+    "Order": 19
+  },
+  {
+    "IsArchived": true,
+    "Id": 32,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "Done\uCE74\uB4DC \uB0A0\uC9DC \uC790\uB3D9 \uAE30\uB85D",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-14T00:00:00",
+    "CompletedDate": "2025-11-17T17:18:25.5443943+09:00",
+    "Content": "\uCE74\uB4DC \uC0C1\uD0DC\uAC00 Done \uC774\uBA74 \uC644\uB8CC \uB0A0\uC9DC \uC790\uB3D9 \uAE30\uB85D",
+    "Order": 27
+  },
+  {
+    "IsArchived": true,
+    "Id": 34,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB370\uC774\uD130 \uCD08\uAE30\uD654 \uBC84\uD2BC",
+    "Tags": [
+      "Data"
+    ],
+    "Deadline": "2025-11-14T10:31:58.6932202+09:00",
+    "CompletedDate": "2025-11-14T11:32:46.6439875+09:00",
+    "Content": "\uD504\uB85C\uADF8\uB7A8 \uB0B4\uBD80 \uB370\uC774\uD130 \uCD08\uAE30\uD654",
+    "Order": 17
+  },
+  {
+    "IsArchived": true,
+    "Id": 35,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "board \uBD88\uB7EC\uC624\uAE30 \uAE30\uB2A5",
+    "Tags": [
+      "Data"
+    ],
+    "Deadline": "2025-11-14T11:31:36.9433616+09:00",
+    "CompletedDate": "2025-11-14T14:10:31.6864218+09:00",
+    "Content": "\uAE30\uC874 board \uD639\uC740 back-up \uBCF4\uB4DC \uBD88\uB7EC\uC624\uB294 \uAE30\uB2A5",
+    "Order": 15
+  },
+  {
+    "IsArchived": true,
+    "Id": 36,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uD0DC\uADF8 \uAC00\uB9AC\uB294 \uBC84\uADF8 \uC218\uC815",
+    "Tags": [
+      "UI",
+      "BugFix"
+    ],
+    "Deadline": "2025-11-14T14:27:05.9625058+09:00",
+    "CompletedDate": "2025-11-17T11:29:08.1796168+09:00",
+    "Content": "\uD0DC\uADF8\uC758 \uAE38\uC774\uB098 \uAC1C\uC218\uAC00 \uB298\uC5B4\uB098\uBA74 \uC2A4\uD06C\uB864\uBC14\uAC00 auto\uB85C \uC2E4\uD589\uB418\uB294\uB370 \uD604\uC7AC \uCE78\uC774 \uC881\uC544\uC11C \uC2A4\uD06C\uB864\uBC14\uAC00 \uD0DC\uADF8\uB97C \uAC00\uB9BC",
+    "Order": 12
+  },
+  {
+    "IsArchived": true,
+    "Id": 37,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCE74\uB4DC \uBCF5\uC0AC \uBD99\uC5EC\uB123\uAE30 \uAE30\uB2A5",
+    "Tags": [
+      "Backend",
+      "UI"
+    ],
+    "Deadline": "2025-11-17T09:21:50.8574871+09:00",
+    "CompletedDate": "2025-11-17T10:39:14.7790775+09:00",
+    "Content": "- \uBCF5\uC0AC\uD560 \uCE74\uB4DC \uD074\uB9AD \uD6C4 Ctrl\u002BC\uB85C \uCE74\uB4DC \uB0B4\uC6A9 \uBCF5\uC0AC\r\n- Ctrl\u002BV\uB85C \uCE74\uB4DC \uBD99\uC5EC\uB123\uAE30\r\n- \uBCF5\uC0AC\uB41C \uCE74\uB4DC\uB294 \uCEEC\uB7FC \uAC00\uC7A5 \uC544\uB7AB\uC904\uC5D0 \uBC30\uCE58",
+    "Order": 11
+  },
+  {
+    "IsArchived": true,
+    "Id": 38,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "Undo/Redo \uAE30\uB2A5 \uAD6C\uD604",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-18T00:00:00",
+    "CompletedDate": "2025-11-17T12:52:20.1625594+09:00",
+    "Content": "- Ctrl\u002BZ\uC2DC Undo / Ctrl\u002BY\uC2DC Redo\r\n- \uCE74\uB4DC\uAC12 \uBCC0\uD654 \uC2DC Undo \uC2A4\uD0DD\uC5D0 \uC774\uC804 \uCE74\uB4DC \uAC12 \uC800\uC7A5\r\n- Undo\uC2DC Redo \uC2A4\uD0DD\uC5D0 \uC774\uC804 \uCE74\uB4DC \uAC12 \uC800\uC7A5",
+    "Order": 5
+  },
+  {
+    "IsArchived": true,
+    "Id": 39,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "ESC\uD0A4 \uC81C\uC5B4",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-18T00:00:00",
+    "CompletedDate": "2025-11-17T17:31:09.7829908+09:00",
+    "Content": "- ESC\uD0A4\uB85C \uD31D\uC5C5\uCC3D \uB2EB\uAE30\r\n- \uBA54\uC778 \uBDF0\uC5D0\uC11C ESC\uD0A4 \uC785\uB825\uC2DC \uC885\uB8CC \uD655\uC778 \uD6C4 \uB2EB\uAE30",
+    "Order": 6
+  },
+  {
+    "IsArchived": true,
+    "Id": 40,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uB85C\uADF8 \uD31D\uC5C5\uCC3D",
+    "Tags": [
+      "UI",
+      "Backend"
+    ],
+    "Deadline": "2025-11-18T00:00:00",
+    "CompletedDate": "2025-11-18T12:13:45.1427071+09:00",
+    "Content": "- \uB85C\uADF8 \uD31D\uC5C5\uCC3D \uAD6C\uD604\r\n- \uAE30\uC874 \uCE74\uB4DC CRUD, \uB4DC\uB798\uADF8, \uBCF4\uB4DC \uB370\uC774\uD130 \uB4F1 \uBAA8\uB4E0 \uAE30\uB2A5 \uB85C\uADF8 \uCC0D\uD788\uB3C4\uB85D \uD568",
+    "Order": 8
+  },
+  {
+    "IsArchived": true,
+    "Id": 43,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uC81C\uBAA9 \uC6CC\uD130\uB9C8\uD06C \uC704\uCE58 \uC870\uC815",
+    "Tags": [
+      "BugFix",
+      "UI"
+    ],
+    "Deadline": "2025-11-18T08:40:21.7030655+09:00",
+    "CompletedDate": "2025-11-18T12:52:41.4353173+09:00",
+    "Content": "- \uC6CC\uD130\uB9C8\uD06C \uC704\uCE58\uAC00 \uC0B4\uC9DD \uB0AE\uC74C\r\n- \uB9C8\uC9C4 \uC870\uC808",
+    "Order": 7
+  },
+  {
+    "IsArchived": true,
+    "Id": 45,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uCE74\uB4DC \uBCF4\uB354 \uC815\uB82C",
+    "Tags": [
+      "UI"
+    ],
+    "Deadline": "2025-11-18T11:42:51.2821831+09:00",
+    "CompletedDate": "2025-11-18T12:48:48.5817269+09:00",
+    "Content": "- \uC0C8\uB85C \uC815\uB82C Center\uB85C \uC218\uC815\r\n- \uB9C8\uC9C4 \uC7A1\uD600\uC788\uC5B4\uC11C \uAC00\uC6B4\uB370 \uC544\uB2C8\uC5C8\uC5B4\uC11C \uB9C8\uC9C4 \uB77C\uC778 \uC0AD\uC81C",
+    "Order": 9
+  },
+  {
+    "IsArchived": true,
+    "Id": 46,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "MainViewModel \uC791\uC5C5 \uBD84\uB9AC",
+    "Tags": [
+      "Backend"
+    ],
+    "Deadline": "2025-11-19T00:00:00",
+    "CompletedDate": "2025-11-18T16:21:39.18818+09:00",
+    "Content": "- \uBAB0\uB824\uC788\uB294 \uC791\uC5C5 Service\uB85C \uBD84\uB9AC",
+    "Order": 5
+  },
+  {
+    "IsArchived": true,
+    "Id": 47,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "MVVM \uD328\uD134 \uC704\uBC30 \uD56D\uBAA9 \uC218\uC815",
+    "Tags": [],
+    "Deadline": "2025-11-18T00:00:00",
+    "CompletedDate": "2025-11-19T17:59:17.8808234+09:00",
+    "Content": "- \uD31D\uC5C5\uCC3D: View\uB294 ON/OFF\uB9CC \uAD00\uB9AC, \uB098\uBA38\uC9C0 \uB370\uC774\uD130 \uAD00\uB828 \uB85C\uC9C1\uC740 ViewModel\uAC00 \uAD00\uB9AC\r\n- \uB4DC\uB798\uADF8 \uC911 \uBC1C\uC0DD\uD558\uB294 \uBE44\uC988\uB2C8\uC2A4 \uB85C\uC9C1 ViewModel\uB85C \uC704\uC784\r\n- MessageBox -\u003E DialogService\uB85C \uAD00\uB9AC",
+    "Order": 0
+  },
+  {
+    "IsArchived": true,
+    "Id": 63,
+    "Assignee": "\uCD5C\uC774\uC2B9\uC6B0",
+    "Status": "Done",
+    "Title": "\uBC1C\uD45C\uC6A9 \uB370\uC774\uD130 \uC0DD\uC131",
+    "Tags": [
+      "Data"
+    ],
+    "Deadline": "2025-11-20T00:00:00",
+    "CompletedDate": "2025-11-21T12:44:48.6778761+09:00",
+    "Content": "\uBC1C\uD45C\uC5D0 \uC0AC\uC6A9\uB420 \uB370\uC774\uD130 \uC0DD\uC131ddddd",
+    "Order": 1
+  },
+  {
+    "IsArchived": false,
+    "Id": 70,
+    "Assignee": "asdf",
+    "Status": "ToDo",
+    "Title": "fasdf",
+    "Tags": [],
+    "Deadline": "2026-02-10T15:53:00.6692081+09:00",
+    "CompletedDate": null,
+    "Content": "asdf",
+    "Order": 6
+  }
+]
